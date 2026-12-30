@@ -1,6 +1,6 @@
-# MMC-MID-Family-Medicine
+# MMC-MCQs
 
-An interactive, single-file HTML multiple-choice question (MCQ) bank built from university Family Medicine lectures using structured AI prompts. Designed for fast, active-recall exam revision—no passive slide re-reading required.
+An interactive, single-file HTML multiple-choice question (MCQ) bank built from university Medicine lectures using structured AI prompts. Designed for fast, active-recall exam revision—no passive slide re-reading required.
 
 ## Live Site
 **[Open the MCQ Bank](https://mustafaaj227.github.io/MMC-MID-Family-Medicine/)**
