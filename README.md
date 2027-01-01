@@ -1,6 +1,6 @@
-# MMC-MID-Family-Medicine
+# MMC-Trainer
 
-An interactive, single-file HTML multiple-choice question (MCQ) bank built from university Family Medicine lectures using structured AI prompts. Designed for fast, active-recall exam revision—no passive slide re-reading required.
+An interactive, single-file HTML multiple-choice question (MCQ) bank built from university lectures using structured AI prompts. Designed for fast, active-recall exam revision—no passive slide re-reading required.
 
 ## Live Site
 **[Open the MCQ Bank](https://mustafaaj227.github.io/Project-Firnas/)**
@@ -12,19 +12,8 @@ An interactive, single-file HTML multiple-choice question (MCQ) bank built from 
 2. **AI-Assisted Question Generation:** Structured prompts turn those high-yield facts into clinically oriented MCQs with concise explanations and balanced answer keys.
 3. **Interactive Self-Testing:** All lectures are merged into a single HTML web app featuring randomized option shuffling and instant feedback for quick revision on desktop or mobile.
 
----
 
-## Covered Lectures
-- Chest Pain
-- Consultation
-- Counseling
-- Dizziness
-- Dyspnea
-- Fever
-- Headache
-- Lower Back Pain
-- Principles of Family Medicine
-- Red Eye
+
 
 ---
 
